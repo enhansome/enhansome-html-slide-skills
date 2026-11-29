@@ -20,7 +20,7 @@
                 "open_issues": 71,
                 "owner": "zarazhangrui",
                 "repo": "frontend-slides",
-                "stars": 33025,
+                "stars": 33070,
                 "topics": [
                   "ai-slides",
                   "anthropic",
@@ -52,7 +52,7 @@
                 "open_issues": 52,
                 "owner": "op7418",
                 "repo": "guizang-ppt-skill",
-                "stars": 30530,
+                "stars": 30566,
                 "topics": [
                   "ai-agent",
                   "claude-code",
@@ -85,7 +85,7 @@
                 "open_issues": 0,
                 "owner": "alchaincyf",
                 "repo": "huashu-design",
-                "stars": 31144,
+                "stars": 31193,
                 "topics": [
                   "agent-skills",
                   "ai-design",
@@ -127,7 +127,7 @@
                 "open_issues": 2,
                 "owner": "nicobailon",
                 "repo": "visual-explainer",
-                "stars": 11316,
+                "stars": 11329,
                 "topics": []
               },
               "title": "4. nicobailon/visual-explainer · ⭐ 10,739",
@@ -148,7 +148,7 @@
                 "open_issues": 17,
                 "owner": "chuspeeism",
                 "repo": "dashi-ppt-skill",
-                "stars": 11259,
+                "stars": 11280,
                 "topics": [
                   "agent-skill",
                   "ai-agent",
@@ -180,11 +180,11 @@
                 "id": 1221509404,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T14:03:02Z",
-                "open_issues": 115,
+                "last_commit": "2026-11-28T16:09:17Z",
+                "open_issues": 117,
                 "owner": "open-slide",
                 "repo": "open-slide",
-                "stars": 9945,
+                "stars": 9953,
                 "topics": [
                   "agent",
                   "react",
@@ -209,7 +209,7 @@
                 "open_issues": 14,
                 "owner": "lewislulu",
                 "repo": "html-ppt-skill",
-                "stars": 9230,
+                "stars": 9240,
                 "topics": []
               },
               "title": "7. lewislulu/html-ppt-skill · ⭐ 8,943",
@@ -230,7 +230,7 @@
                 "open_issues": 1,
                 "owner": "zarazhangrui",
                 "repo": "beautiful-html-templates",
-                "stars": 5071,
+                "stars": 5078,
                 "topics": []
               },
               "title": "8. zarazhangrui/beautiful-html-templates · ⭐ 4,914",
@@ -363,7 +363,7 @@
                 "open_issues": 3,
                 "owner": "vigorX777",
                 "repo": "ppt-svg-generator",
-                "stars": 262,
+                "stars": 263,
                 "topics": []
               },
               "title": "13. vigorX777/ppt-svg-generator · ⭐ 262",
@@ -384,7 +384,7 @@
                 "open_issues": 0,
                 "owner": "Akxan",
                 "repo": "ppt-agent-skill",
-                "stars": 228,
+                "stars": 238,
                 "topics": [
                   "ai-agent",
                   "ai-presentation",
@@ -766,7 +766,7 @@
                 "id": 1283169213,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-11-25T18:44:15Z",
+                "last_commit": "2026-11-28T11:50:17Z",
                 "open_issues": 0,
                 "owner": "patrick-fu",
                 "repo": "frontend-harness-slides",
@@ -813,7 +813,7 @@
               "repo_info": {
                 "archived": false,
                 "description": "A presentation-design skill for Codex and Claude Code that turns page-structured Markdown into styled 1600x900 HTML slides, PNG renders, and exportable PPTX decks.",
-                "homepage": null,
+                "homepage": "https://phlegonlabs.xyz/products/",
                 "id": 1201950129,
                 "language": "JavaScript",
                 "license": null,
@@ -1037,7 +1037,7 @@
             "open_issues": 1,
             "owner": "ningzimu",
             "repo": "image-to-editable-ppt-skill",
-            "stars": 3558,
+            "stars": 3574,
             "topics": [
               "codex",
               "codex-skill",
@@ -1106,7 +1106,7 @@
             "open_issues": 1,
             "owner": "zarazhangrui",
             "repo": "beautiful-html-templates",
-            "stars": 5071,
+            "stars": 5078,
             "topics": []
           },
           "title": "T1. zarazhangrui/beautiful-html-templates · ⭐ 4,914",
@@ -1144,7 +1144,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:18:48.474Z",
+    "last_updated": "2026-11-29T03:20:00.521Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of HTML slide generation skills and template libraries for Claude Code, Codex, Cursor, OpenClaw, and Hermes. 精选 HTML 演示文稿 Skill 与模板库。",
@@ -1156,7 +1156,7 @@
       "open_issues": 3,
       "owner": "ToseaAI",
       "repo": "awesome-html-slide-skills",
-      "stars": 206,
+      "stars": 207,
       "topics": [
         "ai-agents",
         "anthropic",
